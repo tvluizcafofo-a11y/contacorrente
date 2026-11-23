@@ -1596,6 +1596,105 @@
       "numdoc": "202611190450",
       "favorecido": "19/11 19:51 25587170659 Luiz Martins d",
       "historico": "Pix - Recebido"
+    },
+    {
+      "id": 857,
+      "numbanco": 1,
+      "data": "2026-11-23",
+      "valor": 200,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "202611231200000",
+      "favorecido": "20/11 12:12 Geisa Reck Brasil de Souz",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 858,
+      "numbanco": 1,
+      "data": "2026-11-23",
+      "valor": 17,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261123117000",
+      "favorecido": "20/11 13:50 ALEXIS XAVIER DA SILVA",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 859,
+      "numbanco": 1,
+      "data": "2026-11-23",
+      "valor": 0.1,
+      "operacao": "C",
+      "especie": "P",
+      "numdoc": "202611230100",
+      "favorecido": "20/11 21:27 25587170659 Luiz Martins d",
+      "historico": "Pix - Recebido"
+    },
+    {
+      "id": 860,
+      "numbanco": 1,
+      "data": "2026-11-23",
+      "valor": 0.08,
+      "operacao": "C",
+      "especie": "P",
+      "numdoc": "20261123080",
+      "favorecido": "20/11 21:56 25587170659 Luiz Martins d",
+      "historico": "Pix - Recebido"
+    },
+    {
+      "id": 861,
+      "numbanco": 1,
+      "data": "2026-11-23",
+      "valor": 108,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "202611231108000",
+      "favorecido": "21/11 17:10 ALEXIS XAVIER DA SILVA",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 862,
+      "numbanco": 1,
+      "data": "2026-11-23",
+      "valor": 10,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261123110000",
+      "favorecido": "21/11 17:59 ALEXIS XAVIER DA SILVA",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 863,
+      "numbanco": 1,
+      "data": "2026-11-23",
+      "valor": 50,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261123150000",
+      "favorecido": "22/11 13:38 EDGARD PAZOLINI FURTADO D",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 864,
+      "numbanco": 1,
+      "data": "2026-11-23",
+      "valor": 275,
+      "operacao": "D",
+      "especie": "A",
+      "numdoc": "202611231275000",
+      "favorecido": "PJBANK PAGAMENTOS S A",
+      "historico": "Pagamento de Boleto"
+    },
+    {
+      "id": 865,
+      "numbanco": 1,
+      "data": "2026-11-23",
+      "valor": 113.44,
+      "operacao": "D",
+      "especie": "A",
+      "numdoc": "202611231113440",
+      "favorecido": "COOPERATIVA ORIGO GERACAO DIST",
+      "historico": "Pagamento de Boleto"
     }
   ]
 }
