@@ -1695,6 +1695,17 @@
       "numdoc": "202611231113440",
       "favorecido": "COOPERATIVA ORIGO GERACAO DIST",
       "historico": "Pagamento de Boleto"
+    },
+    {
+      "id": 866,
+      "numbanco": 1,
+      "data": "2026-11-23",
+      "valor": 738.61,
+      "operacao": "C",
+      "especie": "O",
+      "numdoc": "202611230738610",
+      "favorecido": "102 0001    25587170659 LUIZ MARTINS D",
+      "historico": "TED Transf.Eletr.Dispon�v"
     }
   ]
 }
