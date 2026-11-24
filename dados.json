@@ -1706,6 +1706,28 @@
       "numdoc": "202611230738610",
       "favorecido": "102 0001    25587170659 LUIZ MARTINS D",
       "historico": "TED Transf.Eletr.Dispon�v"
+    },
+    {
+      "id": 867,
+      "numbanco": 1,
+      "data": "2026-11-24",
+      "valor": 2370,
+      "operacao": "C",
+      "especie": "O",
+      "numdoc": "2026112402370000",
+      "favorecido": "24/11 09:59 RODRIGUES MARTINS IMOVEI",
+      "historico": "Transfer�ncia recebida"
+    },
+    {
+      "id": 868,
+      "numbanco": 1,
+      "data": "2026-11-24",
+      "valor": 2270,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "2026112412270000",
+      "favorecido": "24/11 10:34 Luiz Martins de Souza",
+      "historico": "Pix - Enviado"
     }
   ]
 }
