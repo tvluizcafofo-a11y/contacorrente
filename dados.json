@@ -1728,6 +1728,28 @@
       "numdoc": "2026112412270000",
       "favorecido": "24/11 10:34 Luiz Martins de Souza",
       "historico": "Pix - Enviado"
+    },
+    {
+      "id": 869,
+      "numbanco": 1,
+      "data": "2026-11-25",
+      "valor": 107.01,
+      "operacao": "D",
+      "especie": "A",
+      "numdoc": "202611251107010",
+      "favorecido": "Pagamento de Telefone",
+      "historico": "Pagamento de Telefone"
+    },
+    {
+      "id": 870,
+      "numbanco": 1,
+      "data": "2026-11-25",
+      "valor": 100,
+      "operacao": "C",
+      "especie": "P",
+      "numdoc": "202611250100000",
+      "favorecido": "25/11 07:28 00025587170659 LUIZ MARTIN",
+      "historico": "Pix - Recebido"
     }
   ]
 }
