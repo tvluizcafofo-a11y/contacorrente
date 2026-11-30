@@ -1816,6 +1816,83 @@
       "numdoc": "20261130128000",
       "favorecido": "28/11 16:10 ALEXIS XAVIER DA SILVA",
       "historico": "Pix - Enviado"
+    },
+    {
+      "id": 877,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 70,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261130170000",
+      "favorecido": "29/11 12:03 LUIZ MARTINS DE SOUZA",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 878,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 40,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261130140000",
+      "favorecido": "29/11 12:08 NIC. BR",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 879,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 334.58,
+      "operacao": "D",
+      "especie": "O",
+      "numdoc": "202611301334580",
+      "favorecido": "PREF. MUN. BELO HORIZONTE",
+      "historico": "Pagamento de Impostos"
+    },
+    {
+      "id": 880,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 244.12,
+      "operacao": "D",
+      "especie": "A",
+      "numdoc": "202611301244120",
+      "favorecido": "CONSELHO REGIONAL DE ADMINISTR",
+      "historico": "Pagamento de Boleto"
+    },
+    {
+      "id": 881,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 50,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261130150000",
+      "favorecido": "29/11 14:26 Geisa Reck Brasil de Souz",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 882,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 69,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261130169000",
+      "favorecido": "29/11 17:02 ALEXIS XAVIER DA SILVA",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 883,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 1000,
+      "operacao": "C",
+      "especie": "P",
+      "numdoc": "2026113001000000",
+      "favorecido": "30/11 11:54 00025587170659 LUIZ MARTIN",
+      "historico": "Pix - Recebido"
     }
   ]
 }
