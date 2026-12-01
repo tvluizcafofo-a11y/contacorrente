@@ -1948,6 +1948,28 @@
       "numdoc": "202611301324790",
       "favorecido": "CIA DE SANEAMENTO DE MG",
       "historico": "Pgto conta �gua"
+    },
+    {
+      "id": 889,
+      "numbanco": 1,
+      "data": "2026-12-01",
+      "valor": 60,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261201160000",
+      "favorecido": "01/12 13:48 ALEXIS XAVIER DA SILVA",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 890,
+      "numbanco": 1,
+      "data": "2026-12-01",
+      "valor": 60,
+      "operacao": "C",
+      "especie": "P",
+      "numdoc": "20261201060000",
+      "favorecido": "01/12 13:49 25587170659 Luiz Martins d",
+      "historico": "Pix - Recebido"
     }
   ]
 }
