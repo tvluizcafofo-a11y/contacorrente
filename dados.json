@@ -1893,6 +1893,61 @@
       "numdoc": "2026113001000000",
       "favorecido": "30/11 11:54 00025587170659 LUIZ MARTIN",
       "historico": "Pix - Recebido"
+    },
+    {
+      "id": 884,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 277.69,
+      "operacao": "C",
+      "especie": "P",
+      "numdoc": "202611300277690",
+      "favorecido": "30/11 14:33 00007483756608 CINTHIA REC",
+      "historico": "Pix - Recebido"
+    },
+    {
+      "id": 885,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 216.53,
+      "operacao": "C",
+      "especie": "P",
+      "numdoc": "202611300216530",
+      "favorecido": "30/11 14:34 00007483756608 CINTHIA REC",
+      "historico": "Pix - Recebido"
+    },
+    {
+      "id": 886,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 324,
+      "operacao": "C",
+      "especie": "P",
+      "numdoc": "202611300324000",
+      "favorecido": "30/11 15:41 25587170659 Luiz Martins d",
+      "historico": "Pix - Recebido"
+    },
+    {
+      "id": 887,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 555.38,
+      "operacao": "D",
+      "especie": "O",
+      "numdoc": "202611301555380",
+      "favorecido": "PREF. MUN. BELO HORIZONTE",
+      "historico": "Pagamento de Impostos"
+    },
+    {
+      "id": 888,
+      "numbanco": 1,
+      "data": "2026-11-30",
+      "valor": 324.79,
+      "operacao": "D",
+      "especie": "A",
+      "numdoc": "202611301324790",
+      "favorecido": "CIA DE SANEAMENTO DE MG",
+      "historico": "Pgto conta �gua"
     }
   ]
 }
