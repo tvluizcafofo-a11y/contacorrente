@@ -1970,6 +1970,28 @@
       "numdoc": "20261201060000",
       "favorecido": "01/12 13:49 25587170659 Luiz Martins d",
       "historico": "Pix - Recebido"
+    },
+    {
+      "id": 891,
+      "numbanco": 1,
+      "data": "2026-12-02",
+      "valor": 5166.4,
+      "operacao": "C",
+      "especie": "O",
+      "numdoc": "2026120205166400",
+      "favorecido": "Benef�cio INSS",
+      "historico": "Benef�cio INSS"
+    },
+    {
+      "id": 892,
+      "numbanco": 1,
+      "data": "2026-12-02",
+      "valor": 5100,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "2026120215100000",
+      "favorecido": "02/12 08:22 Luiz Martins de Souza",
+      "historico": "Pix - Enviado"
     }
   ]
 }
