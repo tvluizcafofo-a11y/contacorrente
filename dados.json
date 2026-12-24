@@ -2454,6 +2454,39 @@
       "numdoc": "202612210707000",
       "favorecido": "21/12 16:56 25587170659 Luiz Martins d",
       "historico": "Pix - Recebido"
+    },
+    {
+      "id": 935,
+      "numbanco": 1,
+      "data": "2026-12-23",
+      "valor": 2370,
+      "operacao": "C",
+      "especie": "O",
+      "numdoc": "2026122302370000",
+      "favorecido": "23/12 17:27 RODRIGUES MARTINS IMOVEI",
+      "historico": "Transfer�ncia recebida"
+    },
+    {
+      "id": 936,
+      "numbanco": 1,
+      "data": "2026-12-23",
+      "valor": 87,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261223187000",
+      "favorecido": "23/12 20:48 ALEXIS XAVIER DA SILVA",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 937,
+      "numbanco": 1,
+      "data": "2026-12-24",
+      "valor": 2200,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "2026122412200000",
+      "favorecido": "24/12 11:09 Luiz Martins de Souza",
+      "historico": "Pix Open Finance Envio"
     }
   ]
 }
