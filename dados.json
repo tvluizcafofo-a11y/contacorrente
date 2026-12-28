@@ -2487,6 +2487,72 @@
       "numdoc": "2026122412200000",
       "favorecido": "24/12 11:09 Luiz Martins de Souza",
       "historico": "Pix Open Finance Envio"
+    },
+    {
+      "id": 938,
+      "numbanco": 1,
+      "data": "2026-12-24",
+      "valor": 20,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261224120000",
+      "favorecido": "24/12 16:03 ALEXIS XAVIER DA SILVA",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 939,
+      "numbanco": 1,
+      "data": "2026-12-24",
+      "valor": 30,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261224130000",
+      "favorecido": "24/12 18:17 ALEXIS XAVIER DA SILVA",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 940,
+      "numbanco": 1,
+      "data": "2026-12-28",
+      "valor": 100,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "202612281100000",
+      "favorecido": "26/12 12:20 Geisa Reck Brasil de Souz",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 941,
+      "numbanco": 1,
+      "data": "2026-12-28",
+      "valor": 30,
+      "operacao": "D",
+      "especie": "P",
+      "numdoc": "20261228130000",
+      "favorecido": "27/12 15:12 ALEXIS XAVIER DA SILVA",
+      "historico": "Pix - Enviado"
+    },
+    {
+      "id": 942,
+      "numbanco": 1,
+      "data": "2026-12-28",
+      "valor": 109.89,
+      "operacao": "D",
+      "especie": "A",
+      "numdoc": "202612281109890",
+      "favorecido": "Pagamento de Telefone",
+      "historico": "Pagamento de Telefone"
+    },
+    {
+      "id": 943,
+      "numbanco": 1,
+      "data": "2026-12-28",
+      "valor": 212,
+      "operacao": "C",
+      "especie": "P",
+      "numdoc": "202612280212000",
+      "favorecido": "28/12 08:12 25587170659 Luiz Martins d",
+      "historico": "Pix - Recebido"
     }
   ]
 }
